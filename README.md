@@ -1,2 +1,2 @@
 # gsoc-sweml-sprint-2027
-My Dojo for GSoC 🥋
+Open-Source ML Engineering, PyTorch/Scientific Python Internals, and GSoC 2027 Preparation
